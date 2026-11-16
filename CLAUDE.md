@@ -4,16 +4,9 @@ A per-opportunity pipeline for career-marketing artifacts. It selects, arranges,
 
 ## Vocabulary
 
-- **Organisation**: a company or recruiting agency. The parent; holds context shared across its opportunities.
-- **Opportunity**: a specific demand being pursued, usually a job opening. The unit of work.
-- **Job description (JD)**: the verbatim, ground-truth text of an opportunity's posting.
-- **Recon**: decision-relevant intel gathered about an opportunity and its organisation to inform its artifacts.
-- **Research identity**: the isolated browser persona (its own profile and signed-in accounts) that recon uses to gather intel; never the candidate's real accounts or network.
-- **Signal**: a recon finding that informs an artifact decision, expressed as a fact, never as an instruction on how to write.
-- **Ruling**: a decision the candidate has made on a judgement call for an opportunity, recorded in its `notes.md` so later create and vet runs inherit it rather than re-litigate it.
-- **Target**: an outreach recipient or channel identified by recon (a person, a post, an email).
-- **Artifact**: anything the pipeline produces for an opportunity to submit or act on: resume, cover letter, application answers, outreach actions.
-- **Outreach action**: a drafted, ready-to-send message aimed at a target. The pipeline drafts it; the user sends it.
+The project's terms are defined in the glossary, the one place they are kept:
+
+@GLOSSARY.md
 
 ## The opportunity folder
 
