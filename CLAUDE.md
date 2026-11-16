@@ -10,6 +10,7 @@ A per-opportunity pipeline for career-marketing artifacts. It selects, arranges,
 - **Recon**: decision-relevant intel gathered about an opportunity and its organisation to inform its artifacts.
 - **Research identity**: the isolated browser persona (its own profile and signed-in accounts) that recon uses to gather intel; never the candidate's real accounts or network.
 - **Signal**: a recon finding that informs an artifact decision, expressed as a fact, never as an instruction on how to write.
+- **Ruling**: a decision the candidate has made on a judgement call for an opportunity, recorded in its `notes.md` so later create and vet runs inherit it rather than re-litigate it.
 - **Target**: an outreach recipient or channel identified by recon (a person, a post, an email).
 - **Artifact**: anything the pipeline produces for an opportunity to submit or act on: resume, cover letter, application answers, outreach actions.
 - **Outreach action**: a drafted, ready-to-send message aimed at a target. The pipeline drafts it; the user sends it.
@@ -27,6 +28,7 @@ opportunities/
       recon.md                # recon for this opportunity
       questions.md            # application-page questions
       targets.md              # outreach targets
+      notes.md                # the candidate's recorded rulings and pursuit status
       artifacts/              # everything produced to submit or send
         resume.pdf
         cover-letter.pdf
@@ -38,7 +40,7 @@ Knowledge sits inside the opportunity folder; produced deliverables go inside it
 
 ## The pipeline
 
-Each pursuit moves through stages, each its own skill: discovery, triage, recon, artifact creation, and vetting, with the funnel composing them over a batch. Reach for the skill that matches the work.
+Each pursuit moves through stages, each its own skill: discovery, triage, recon, artifact creation, and vetting, with the funnel composing them over a batch. Reach for the skill that matches the work. Artifact content is written and revised only through the create skill, whatever the stage the change arrives at; direct edits are for mechanical fixes only (a broken render, spelling, formatting), applied in place and re-rendered.
 
 ## Source of truth
 

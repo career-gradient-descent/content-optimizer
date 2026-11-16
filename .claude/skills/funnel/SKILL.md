@@ -37,7 +37,7 @@ State on disk is authoritative: folder presence, the JD frontmatter, the recon f
 
 **6. Produce.** Per Apply, highest effort first, `/create`. Create produces every artifact the opportunity's inputs allow: resume and cover letter by default, application answers when recon captured questions, outreach actions when recon identified targets.
 
-**7. Vet.** `/vet` per Apply. Vet condenses its panel into a few actionable notes per advisor, applies the obvious no-downside fixes itself, and surfaces the judgement calls. **Checkpoint: the judgement calls wait for the user's nod.**
+**7. Vet.** `/vet` per Apply. Vet condenses its panel into a few actionable notes per advisor, applies the obvious no-downside fixes itself, and surfaces the judgement calls. **Checkpoint: the judgement calls wait for the user's nod.** Judgement calls the user accepts are applied through `/create`, never by direct edit.
 
 **8. Action sheet.** The terminal output:
 

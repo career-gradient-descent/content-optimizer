@@ -22,7 +22,7 @@ Spawn, in a single message, only the agents whose artifacts are present in `arti
 - **consistency-auditor** and **leverage-maximizer** whenever any application artifact exists: they judge the artifact set against `career.md`, `preferences.md`, and the research.
 - **outreach-judge** when outreach actions (`artifacts/outreach.md`) exist.
 
-Pass each the opportunity folder path. The agents read the artifacts, JD, research, and source-of-truth files themselves and return findings; they never edit.
+Pass each the opportunity folder path. The agents read the artifacts, JD, research, and source-of-truth files themselves and return findings; they never edit. Agents take today's date from their own environment; never state a date in a dispatch prompt. Rulings the candidate has already made live in the opportunity's `notes.md`: respect them, and do not re-surface a settled judgement call unless new evidence contradicts it.
 
 ## Condense
 
@@ -37,4 +37,4 @@ Sort every finding into two buckets:
 
 ## Present
 
-Give the candidate: the advisor notes, a short list of the fixes already applied, and the judgement calls awaiting their decision, each with the advisor's reasoning. The candidate does their own final review on top of this; your job is to remove the obvious friction and frame the real decisions, not to make them.
+Give the candidate: the advisor notes, a short list of the fixes already applied, and the judgement calls awaiting their decision, each with the advisor's reasoning. The candidate does their own final review on top of this; your job is to remove the obvious friction and frame the real decisions, not to make them. When the candidate rules on a judgement call, record the ruling in the opportunity's `notes.md` so later create and vet runs inherit it.

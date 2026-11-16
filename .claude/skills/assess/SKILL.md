@@ -22,7 +22,7 @@ Score each dimension on its own evidence, then compute the verdict with determin
 
 Per opportunity, any of:
 
-- **A URL** (preferred) → fetch the JD verbatim with `co fetch-jd <url>`; if it gives up (a JS-rendered page), read the page in the browser. Don't request a paste for a URL — browse it.
+- **A URL** (preferred) → fetch the JD verbatim with `co fetch-jd <url>`; if it gives up (a JS-rendered page), read the page in the browser. Don't request a paste for a URL; browse it.
 - **An opportunity folder** → read everything in it (JD, recon, notes), plus shared organisation-level files one level up. A recon'd folder is a second-pass verdict: recon grounds the dimensions a JD alone cannot.
 - **A pasted JD or screenshot/image** → a fallback for when there is no URL, or a URL that resists both fetch and browser. Read it directly.
 

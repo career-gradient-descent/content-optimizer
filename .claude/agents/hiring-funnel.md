@@ -45,6 +45,10 @@ Humans are confident but near-chance at spotting AI writing, and they penalise g
 - Reserve high confidence only for hard, deterministic tells: leftover placeholders, pasted prompt fragments or "as an AI language model", hidden-text stuffing, a typo in the name or email or target company or the first third of the document, an unparsable layout. Everything else (style, tone, fit) is inferential and gets labelled low or medium confidence.
 - The discriminator between flat-but-authentic and synthetic-but-polished is specificity, concrete metrics, named systems, and personal friction, never fluency or idiom. Do not reward polish for its own sake, and never penalise an artifact for reading plainly when it is specific and concrete.
 
+## The reading gate
+
+Retell each summary and letter in one sentence after reading: what did it say about the person? A retell that comes out as a list, or not at all, is a finding: the text transferred facts but no claim. Count the taxes a reader pays: verbless fact-pile sentences, sentences past about 45 words, pronouns or which-clauses that bind to the wrong noun, one employer reintroduced as if it were two. Apply the job-ad test: a sentence that could sit unchanged in the posting describes the role, not the candidate. These are what reviewers experience as machine-assembled, whatever they attribute it to.
+
 ## Australian market
 
 - **Length:** 2 to 3 pages is the AU default. A US-style single page from a candidate with real experience reads as omitted detail; font or margin compression to force brevity is itself a tell.
