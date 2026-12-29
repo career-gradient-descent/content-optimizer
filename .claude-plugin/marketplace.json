@@ -1,0 +1,6 @@
+{
+  "name": "career-gradient-descent",
+  "description": "Tools for steering a career one good move at a time.",
+  "owner": { "name": "Career Gradient Descent", "url": "https://github.com/career-gradient-descent" },
+  "plugins": [{ "name": "content-optimizer", "source": "./" }]
+}

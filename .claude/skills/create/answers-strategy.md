@@ -1,5 +1,0 @@
-# Application Answers Strategy
-
-Answers to an opportunity's application-page questions, drawn from `questions.md`, written into `artifacts/answers.md`. Grounded in `career.md` and in the candidate's voice, every claim traceable. Salary expectations draw on the comp signal from research and the floors in `preferences.md`. When a question names a specific product or tool `career.md` does not record, answer with honest adjacent depth: the nearest recorded episodes and the ramp they evidence ("extensive relational-database work across PostgreSQL and MySQL; SQL Server would be a fast ramp"), never a held-claim and never a bare no.
-
-The candidate applies by hand and holds the final override, so write to inform that moment, never to be pasted blind. For close-ended fields (numbers, selections, booleans): a recommendation, its reasoning, and how strongly it holds, not a bare final value; note what would move it (a salary figure the candidate may shade up or down with the week's leverage). For prose answers: the draft plus a one-line intent, so a rewrite in the candidate's own words keeps the point.

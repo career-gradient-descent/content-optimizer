@@ -1,0 +1,18 @@
+{
+  "description": "A connected account changes nothing until its owner has seen what would change.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv",
+            "args": ["run", "--quiet", "--no-project", "${CLAUDE_PLUGIN_ROOT}/hooks/ask.py"],
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "content-optimizer",
+  "displayName": "Content Optimizer",
+  "description": "Turns any career opportunity into a move ready for your yes, drafted from your own material.",
+  "author": { "name": "Urav Maniar", "url": "https://github.com/urav06" },
+  "repository": "https://github.com/career-gradient-descent/content-optimizer",
+  "license": "MIT",
+  "defaultEnabled": false
+}

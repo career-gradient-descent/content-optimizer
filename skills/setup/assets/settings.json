@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "career-gradient-descent": {
+      "source": { "source": "github", "repo": "career-gradient-descent/content-optimizer" }
+    }
+  },
+  "enabledPlugins": {
+    "content-optimizer@career-gradient-descent": true,
+    "content-optimizer@synced": true
+  }
+}

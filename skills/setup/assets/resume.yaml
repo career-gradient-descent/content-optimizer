@@ -1,0 +1,38 @@
+# An invented person, showing every shape a section can take.
+# Sections print in the order written, under whatever heading you give them.
+name: Noor Halvorsen
+links:
+  noor@example.com: mailto:noor@example.com
+  Bergen, Norway: https://www.openstreetmap.org/relation/2261952
+  noor.example.com: https://noor.example.com
+keywords: [marine engineer, hull inspection, underwater robotics]
+
+Summary: >-
+  Marine engineer who makes inspection boring: surveys that used to need divers
+  and a dry dock now run overnight from a laptop.
+
+Experience:
+  - title: Senior Marine Engineer
+    dates: Mar 2021 - Present
+    subtitle: Fjordline Yards
+    subtitle_url: https://example.com/fjordline
+    about: Ferry repair yard, 140 people
+    location: Bergen, Norway
+    bullets:
+      - "Replaced diver surveys with a tethered inspection robot on 11 ferries; average time out of service fell from nine days to two."
+      - "Wrote the [inspection handbook](https://example.com/handbook) that two other yards now follow."
+
+Projects:
+  - title: Tidewatch
+    url: https://example.com/tidewatch
+    about: Python, hydrophones
+    dates: "2024"
+    bullets:
+      - "Listens for propeller damage from a jetty; caught two faults before either crew noticed."
+
+Skills:
+  Engineering: Hull survey, corrosion, finite element analysis
+  Languages: Norwegian, English
+
+Interests:
+  - Winter swimming, and repairing accordions badly.

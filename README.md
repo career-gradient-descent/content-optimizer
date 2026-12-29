@@ -1,101 +1,44 @@
-<div align="center">
-
 # Content Optimizer
 
-*Gradient descent for your career content.*
+*Gradient descent for your career.*
 
-</div>
+Hand it an opportunity in any form: a job posting, a person worth knowing, a post you should answer, a hunch. It comes back with one move, drafted from your own material and ready for your yes.
 
-A per-opportunity career-marketing pipeline for resumes, cover letters, application answers, and outreach. Half of it is deterministic: YAML schemas, Jinja+LaTeX, ATS-aware PDF rendering, a small Python CLI you can audit line by line. Half is stochastic: Claude Code skills that triage opportunities, research them, draft from your profile, and stress-test the result before you send it.
+> **In:** *"Saw this post from someone at a ferry yard complaining that hull surveys still need divers."*
+>
+> **Out:** *"Reply to her post today, where she raised it. Draft: 'We stopped using divers on eleven ferries. Out of service went from nine days to two. The part that surprised us was the paperwork, not the robot. Happy to show you how it went?' One call for you: is the paperwork line your view? I took it from your notes."*
 
-## The model
+```mermaid
+flowchart LR
+    F["whatever finds things<br/>you · an agent · a friend"] -- opportunity --> P
+    subgraph S["a session in your private repo"]
+        P["Content Optimizer<br/>(this plugin)"] <--> C["your material<br/>career · preferences · voice"]
+        P <--> U["your pursuits"]
+    end
+    P -- move --> Y{"your yes"} --> W["the world"]
+    W -- what came of it --> P
+```
 
-Most career-content AI invents the substance. Hand it a thin profile and it manufactures a resume; give it three bullet points and it writes you a voice you don't have. This toolkit refuses that.
+**This repo is the method. Your material lives in a private repo of yours.** You work in yours, with this installed, the way you open a document with an app. Nothing about you belongs here, and nothing here needs to know who you are.
 
-Your career, your voice, your floors and walk-aways are **inputs you write once, by hand, with care.** Everything downstream is reductive: it filters, polishes, probes, and projects that pre-articulated substance onto a specific opportunity. It never fabricates a metric, never inflates a title, never invents a story. It shadows you.
+## What you can count on
 
-> ### It reduces your effort, not your authenticity.
+- **Only your yes reaches the world.** It prepares everything up to the last step. A connected account can read and save drafts. For anything more, a hook stops it and shows you what it would do.
+- **Every claim is yours.** It selects, orders and sharpens what you wrote down. It does not invent a metric, stretch a title or turn something you studied into something you did.
+- **Using it keeps it current.** What you mention in passing is filed where it belongs. Put `tend` on a schedule and it comes to you with the few things only you can answer.
 
-That's the whole thesis. The pipeline is a state machine you can read end to end, and what it surfaces is *your* material, approximated under each opportunity.
+## The three skills
 
-The cost is front-loaded and real. Half a workday on `career.md` is the honest figure, and skipping it is the one failure mode that yields shallow, obviously reverse-engineered output no prompt can save. Do it properly and per-opportunity friction approaches zero, then keeps compounding as you tune your context files to model your own judgment and hand more of the loop over without losing a thing.
-
-## The pipeline
-
-> **`/assess` → set up → `/recon` → `/create` → `/vet` → submit**
-
-| Stage | You say | Result |
-|---|---|---|
-| **Triage** | `/assess <url(s) or folder>` | Apply / Maybe / Skip per JD, with V/P/EV scores against your profile |
-| **Set up** | *"set up an opportunity for `<url>`"* | Folder scaffolded, JD pulled in, row logged in your tracker |
-| **Recon** *(opt.)* | `/recon <folder>` | First-party source resolved; `recon.md`, `org-recon.md`, `questions.md`, `targets.md` |
-| **Create** | `/create <folder>` | Tailored resume + cover letter by default, plus answers and outreach when recon supplies them |
-| **Vet** *(opt.)* | `/vet <slug>` | Five-agent adversarial panel, condensed to a few actionable notes with the obvious fixes already applied |
-
-Run a single stage at will, or hand a whole batch to **`/funnel`**, which composes the stages end to end: triage, setup, recon, a second-pass triage, creation, and vetting, finishing in an action sheet.
-
-JD extraction is deterministic where the page allows; JS-heavy ATS pages (much of Workday, Ashby) are read in the browser.
-
-Everything around the edges is plain conversation, grounded in the same context files: follow-up emails, *"have I applied here before?"*, *"what's stalled in my pipeline?"*. Those last two read straight from `tracker.xlsx`, the state you keep by hand; Claude reads it freely and edits a cell only at your word, with your spreadsheet's own dropdown rules enforced.
-
-## Requirements
-
-First-class on macOS and Linux. Windows works through WSL2; expect rougher edges.
-
-| Tool | For |
+| | |
 |---|---|
-| **Python 3.13+** | the CLI |
-| **[uv](https://docs.astral.sh/uv/)** *(recommended)* | environment + running `co` |
-| **[Docker](https://www.docker.com/products/docker-desktop/)** | LaTeX compilation, sandboxed (~5 GB image on first render) |
-| **[Claude Code](https://www.anthropic.com/claude-code)** | the skills and agents |
+| `pursue` | an opportunity becomes a move |
+| `tend` | your material and your pursuits stay current |
+| `setup` | an interview builds your private repo |
 
-Other coding agents can drive the CLI and read the context files, but the skills, subagents, and slash commands are built for Claude Code, so expect partial function elsewhere.
+## Start
 
-## Setup
+Make a new private repo and follow [the first step of the manual](MANUAL.md#connecting-it). Then an interview builds your material. Set aside real time for it: a few honest hours are what everything afterwards is made of.
 
-This is not a clone-and-go repo. The setup is the filter, and most won't clear it. By design.
+The [manual](MANUAL.md) also covers how it all works, using it from your phone, and its limits.
 
-```bash
-git clone <repo> && cd content-optimizer
-uv sync
-```
-
-Then build your context files. Each ships with a `.example` template that embeds its own interview instructions. Open a fresh Claude Code chat and let it walk you through:
-
-```
-Look at @career.md.example and help me set up my career file.
-Ask me probing questions until you have everything.
-```
-```
-Look at @preferences.md.example and help me set up my preferences file.
-```
-
-| File | What it is | Effort |
-|---|---|---|
-| `career.md` | Your full profile, the source every artifact draws from | **High, upfront** |
-| `preferences.md` | Floors, walk-aways, situational scoring for triage | Medium |
-| `.claude/skills/create/voice.local.md` | Your voice, conventions, and phrasings to never produce *(optional)* | Low, ongoing |
-| `tracker.xlsx` | Application state: `cp tracker.xlsx.example tracker.xlsx`, then maintain it in your spreadsheet app | Ongoing |
-
-Be ruthless about depth in `career.md`. Every role, project, mark, publication, side quest: what you owned, what you wrestled with, what you'd do differently.
-
-<details>
-<summary><b>Calibrating baselines (recommended, once you're rolling)</b></summary>
-
-<br>
-
-`create` works best when `defaults/resume.yaml` holds a clean, opportunity-agnostic version of your resume in your usual voice and structure. Per-opportunity artifacts then become *tactical edits* of that baseline rather than greenfield rewrites, which is what keeps every resume from reading as machine-made. Generate one well, save it as the default, refine over time. Without it, generation still works; it just starts from scratch each time.
-
-</details>
-
-## The CLI
-
-The deterministic half is a handful of `co` commands: `new-opportunity`, `fetch-jd`, `render`, `tracker`, `archive`. You rarely call them directly; Claude does, as it runs the pipeline. Full reference: **[`cli/README.md`](cli/README.md)**.
-
----
-
-<div align="center">
-
-*A meticulous job hunt, version-controlled. If it's useful to you, star it.*
-
-</div>
+MIT licensed. Use it, fork it, make it yours.

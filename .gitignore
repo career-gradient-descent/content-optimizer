@@ -1,22 +1,3 @@
-### Python ###
-__pycache__/
-.venv/
-.ruff_cache/
-
-### Personal ###
-career.md
-preferences.md
-tracker.xlsx
-~$*.xlsx
-
-defaults/*
-!defaults/.gitkeep
-
-opportunities/*
-!opportunities/.gitkeep
-
-**/*.local.md
-.claude/local/
-
-### Editor ###
-.vscode/
+.DS_Store
+.claude/settings.local.json
+skills/**/*.pdf

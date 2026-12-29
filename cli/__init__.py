@@ -1,1 +1,0 @@
-""" Career content generation CLI. """
