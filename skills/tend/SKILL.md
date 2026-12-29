@@ -18,6 +18,8 @@ The working directory is the owner's repo, mapped by its `CLAUDE.md`. Read it al
 
 ## Act
 
+On a schedule nobody is there to approve anything, and a run that asks waits for ever. Leave out whatever would ask: stay in this repo, and read the owner's public work on the web.
+
 In `pursuits/`, act: land what was stranded, close what is over, and prepare the next move with the `pursue` skill.
 
 `career.md`, `preferences.md`, `voice.md` and `resume.yaml` are the owner's words. Change them only in conversation with the owner. Otherwise write down the exact edit you would make, and ask.
