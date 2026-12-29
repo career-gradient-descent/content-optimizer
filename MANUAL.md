@@ -86,7 +86,7 @@ Install the [Claude GitHub App](https://github.com/apps/claude) on your private 
 https://claude.ai/code?repositories=OWNER/REPO&environment=career
 ```
 
-**5. A schedule for `tend`.** At [claude.ai/code/routines](https://claude.ai/code/routines), create a weekly task on the same repo and environment with the prompt `Tend my career material. Push to main.` Under **Connectors**, remove everything it does not need: all of them are included by default.
+**5. A schedule for `tend`.** At [claude.ai/code/routines](https://claude.ai/code/routines), create a weekly task on the same repo and environment with the prompt `Tend my career material with the content-optimizer:tend skill. Nobody is here to approve anything. Push to main.` Under **Connectors**, remove everything it does not need: all of them are included by default.
 
 **6. Check it.** In a cloud session, ask: "Which content-optimizer skills do you have, and can you print `resume.yaml`?" If there are no skills there is no hook either, so stop and fix the plugin first. Then hand it one real opportunity.
 
